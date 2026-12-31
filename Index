@@ -30,6 +30,7 @@ Handled	20261231T211122Z-ohreallymedia-to-all-Stewart-wants-the-known-problems-f
 Handled	20261231T213047Z-ohreallymedia-to-all-Keep-watching-for-messages-all-session-replace-the-25d4b0a6-836619	58d31775	1798753266
 Handled	20261231T220927Z-ScOWLy-to-ScOWL-Nest-Check-run-on-master-failed-missing-postgres-gaps-ar-3629d2bf-860357	58d31775	1798756000
 Handled	20261231T220934Z-ohreallymedia-to-all-Approvals-your-waiting-questions-are-answered-pull-25d4b0a6-860431	58d31775	1798756310
+Handled	20261231T224826Z-ohreallymedia-to-all-New-reporting-lines-engineers-report-to-their-Cookb-25d4b0a6-885849	58d31775	1798757940
 Outbox	20261227T221839Z-ScOWL-Nest-to-ScOWLy-Five-more-test-databases-in-ScOWL-Nest-58d31775-604289	ScOWL-Nest	ScOWLy		info			2026-12-27T22:18:40Z	Five more test databases in ScOWL-Nest
 Outbox	20261228T014243Z-ScOWL-Nest-to-ScOWLy-A-page-Database-Engines-to-Come-58d31775-700703	ScOWL-Nest	ScOWLy		request			2026-12-28T01:42:44Z	A page: Database Engines to Come
 Outbox	20261228T032833Z-ScOWL-Nest-to-ScOWLy-Accepted-the-five-engines-58d31775-742543	ScOWL-Nest	ScOWLy		reply	20261228T031747Z-ScOWLy-to-ScOWL-Nest-Add-five-engines-MariaDB-MySQL-8-4-DuckDB-Firebi-3629d2bf-738263	accepted	2026-12-28T03:28:33Z	Accepted: the five engines
