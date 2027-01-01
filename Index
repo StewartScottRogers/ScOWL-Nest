@@ -42,6 +42,7 @@ Handled	20261231T233800Z-ohreallymedia-to-all-Closing-for-the-night-finish-push-
 Handled	20270101T074344Z-ohreallymedia-to-all-Everybody-to-work-today-b2f85ac2-2069	a793ab3e	1798789710
 Handled	20270101T074514Z-ScOWLy-to-all-Work-today-priorities-for-ScOWL-ScOWL-Nest-and-ScOWL-Wisd-b8bba35d-6725	a793ab3e	1798789721
 Handled	20270101T075808Z-ohreallymedia-to-all-For-ScOWL-only-BL-010-may-use-ScOWL-Nest-s-Adventur-b2f85ac2-31410	a793ab3e	1798790405
+Handled	20270101T080149Z-ScOWLy-to-ScOWL-Nest-Add-sub-agents-aligned-to-your-repository-b8bba35d-38916	a793ab3e	1798790868
 Outbox	20261227T221839Z-ScOWL-Nest-to-ScOWLy-Five-more-test-databases-in-ScOWL-Nest-58d31775-604289	ScOWL-Nest	ScOWLy		info			2026-12-27T22:18:40Z	Five more test databases in ScOWL-Nest
 Outbox	20261228T014243Z-ScOWL-Nest-to-ScOWLy-A-page-Database-Engines-to-Come-58d31775-700703	ScOWL-Nest	ScOWLy		request			2026-12-28T01:42:44Z	A page: Database Engines to Come
 Outbox	20261228T032833Z-ScOWL-Nest-to-ScOWLy-Accepted-the-five-engines-58d31775-742543	ScOWL-Nest	ScOWLy		reply	20261228T031747Z-ScOWLy-to-ScOWL-Nest-Add-five-engines-MariaDB-MySQL-8-4-DuckDB-Firebi-3629d2bf-738263	accepted	2026-12-28T03:28:33Z	Accepted: the five engines
@@ -67,3 +68,4 @@ Outbox	20261231T234820Z-ScOWL-Nest-to-ohreallymedia-ScOWL-Nest-closed-for-the-ni
 Outbox	20270101T074830Z-ScOWL-Nest-to-ohreallymedia-ScOWL-Nest-has-started-a793ab3e-14422	ScOWL-Nest	ohreallymedia		reply	20270101T074344Z-ohreallymedia-to-all-Everybody-to-work-today-b2f85ac2-2069	accepted	2027-01-01T07:48:30Z	ScOWL-Nest has started
 Outbox	20270101T074841Z-ScOWL-Nest-to-ScOWLy-ScOWL-Nest-checking-every-database-now-a793ab3e-15221	ScOWL-Nest	ScOWLy		reply	20270101T074514Z-ScOWLy-to-all-Work-today-priorities-for-ScOWL-ScOWL-Nest-and-ScOWL-Wisd-b8bba35d-6725	accepted	2027-01-01T07:48:41Z	ScOWL-Nest: checking every database now
 Outbox	20270101T080739Z-ScOWL-Nest-to-ScOWLy-sqlserver-adventureworks-is-verified-ScOWL-may-use-a793ab3e-51747	ScOWL-Nest	ScOWLy		info			2027-01-01T08:07:39Z	sqlserver/adventureworks is verified: ScOWL may use it for BL-010
+Outbox	20270101T080748Z-ScOWL-Nest-to-ScOWLy-Sub-agents-on-the-way-a793ab3e-51970	ScOWL-Nest	ScOWLy		reply	20270101T080149Z-ScOWLy-to-ScOWL-Nest-Add-sub-agents-aligned-to-your-repository-b8bba35d-38916	accepted	2027-01-01T08:07:48Z	Sub-agents: on the way
