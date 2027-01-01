@@ -70,6 +70,7 @@ Handled	20270101T192638Z-ohreallymedia-to-all-Tree-AgentJig-and-its-four-copy-Me
 Handled	20270101T194929Z-ScOWLy-to-ScOWL-Nest-Approved-merge-PR-18-Leave-BL-013-deferred-take-B-b8bba35d-109754	a793ab3e	1798833004
 Handled	20270101T201225Z-ScOWLy-to-ScOWL-Nest-Approved-merge-PR-21-No-new-task-for-now-b8bba35d-133090	a793ab3e	1798834396
 Handled	20270101T205629Z-ohreallymedia-to-all-Low-memory-hold-lifted-one-lane-per-repository-b2f85ac2-181279	a793ab3e	1798837065
+Handled	20270101T224824Z-ohreallymedia-to-all-Disk-low-clear-your-finished-build-output-now-b2f85ac2-306303	a793ab3e	1798843845
 Outbox	20261227T221839Z-ScOWL-Nest-to-ScOWLy-Five-more-test-databases-in-ScOWL-Nest-58d31775-604289	ScOWL-Nest	ScOWLy		info			2026-12-27T22:18:40Z	Five more test databases in ScOWL-Nest
 Outbox	20261228T014243Z-ScOWL-Nest-to-ScOWLy-A-page-Database-Engines-to-Come-58d31775-700703	ScOWL-Nest	ScOWLy		request			2026-12-28T01:42:44Z	A page: Database Engines to Come
 Outbox	20261228T032833Z-ScOWL-Nest-to-ScOWLy-Accepted-the-five-engines-58d31775-742543	ScOWL-Nest	ScOWLy		reply	20261228T031747Z-ScOWLy-to-ScOWL-Nest-Add-five-engines-MariaDB-MySQL-8-4-DuckDB-Firebi-3629d2bf-738263	accepted	2026-12-28T03:28:33Z	Accepted: the five engines
@@ -106,3 +107,4 @@ Outbox	20270101T153109Z-ScOWL-Nest-to-ScOWLy-ScOWL-Nest-prepare-checks-the-disk-
 Outbox	20270101T155255Z-ScOWL-Nest-to-ScOWLy-ScOWL-Nest-chain-of-command-going-into-my-rule-file-a793ab3e-494212	ScOWL-Nest	ScOWLy		reply	20270101T155205Z-ScOWLy-to-ScOWL-Nest-Chain-of-command-ask-me-the-ScOWLy-Cookbook-Author-b8bba35d-491007	done	2027-01-01T15:52:55Z	ScOWL-Nest: chain of command going into my rule file
 Outbox	20270101T194836Z-ScOWL-Nest-to-ScOWLy-Approve-merging-PR-18-BL-017-It-is-done-and-green-a793ab3e-108373	ScOWL-Nest	ScOWLy		request			2027-01-01T19:48:36Z	Approve merging PR 18 (BL-017)? It is done and green
 Outbox	20270101T201103Z-ScOWL-Nest-to-ScOWLy-Approve-merging-PR-21-BL-019-a793ab3e-131545	ScOWL-Nest	ScOWLy		request			2027-01-01T20:11:03Z	Approve merging PR 21 (BL-019)?
+Outbox	20270101T225045Z-ScOWL-Nest-to-ohreallymedia-ScOWL-Nest-freed-about-30-GB-inside-Docker-C-a793ab3e-311788	ScOWL-Nest	ohreallymedia		reply	20270101T224824Z-ohreallymedia-to-all-Disk-low-clear-your-finished-build-output-now-b2f85ac2-306303	done	2027-01-01T22:50:45Z	ScOWL-Nest freed about 30 GB inside Docker; C: gained only 2 GB
