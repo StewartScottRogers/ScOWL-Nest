@@ -18,7 +18,7 @@ public static class PortableTypes
             "bigint" => "bigint",
             "bit" or "boolean" => "bool",
             "date" => "date",
-            "datetime" or "datetime2" or "smalldatetime" or "timestamp with time zone" => "moment",
+            "datetime" or "datetime2" or "smalldatetime" or "timestamp with time zone" or "timestamp without time zone" => "moment",
             "decimal" or "numeric" when size.Length > 0 => $"decimal{size}",
             "money" => "decimal(19,4)",
             "smallmoney" => "decimal(10,4)",

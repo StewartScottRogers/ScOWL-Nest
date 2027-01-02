@@ -31,3 +31,5 @@ until disk space is freed on the factory computer.
 
 - 2027-01-01: Created.
 - 2027-01-01: Backlog -> Deferred. Needs images rebuilt, and C: has under 10 GB free
+- 2027-01-01: Deferred -> Backlog. ScOWLy took it off hold: C: has room again
+- 2027-01-01: Backlog -> Doing. Criteria at claim: 9b37460c 07750b47.

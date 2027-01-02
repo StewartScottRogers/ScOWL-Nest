@@ -124,5 +124,47 @@
     "foreignKeys": [
       {"columns": ["book_ref"], "table": "bookings.bookings", "references": ["book_ref"]}
     ]
+  },
+  {
+    "name": "bookings.airplanes",
+    "rows": 10,
+    "columns": [
+      {"name": "airplane_code", "type": "character(3)", "nullable": true},
+      {"name": "model", "type": "text", "nullable": true},
+      {"name": "range", "type": "integer", "nullable": true},
+      {"name": "speed", "type": "integer", "nullable": true}
+    ]
+  },
+  {
+    "name": "bookings.airports",
+    "rows": 5501,
+    "columns": [
+      {"name": "airport_code", "type": "character(3)", "nullable": true},
+      {"name": "airport_name", "type": "text", "nullable": true},
+      {"name": "city", "type": "text", "nullable": true},
+      {"name": "country", "type": "text", "nullable": true},
+      {"name": "coordinates", "type": "point", "nullable": true},
+      {"name": "timezone", "type": "text", "nullable": true}
+    ]
+  },
+  {
+    "name": "bookings.timetable",
+    "rows": 21758,
+    "columns": [
+      {"name": "flight_id", "type": "integer", "nullable": true},
+      {"name": "route_no", "type": "text", "nullable": true},
+      {"name": "departure_airport", "type": "character(3)", "nullable": true},
+      {"name": "arrival_airport", "type": "character(3)", "nullable": true},
+      {"name": "status", "type": "text", "nullable": true},
+      {"name": "airplane_code", "type": "character(3)", "nullable": true},
+      {"name": "scheduled_departure", "type": "timestamp with time zone", "nullable": true},
+      {"name": "scheduled_departure_local", "type": "timestamp without time zone", "nullable": true},
+      {"name": "actual_departure", "type": "timestamp with time zone", "nullable": true},
+      {"name": "actual_departure_local", "type": "timestamp without time zone", "nullable": true},
+      {"name": "scheduled_arrival", "type": "timestamp with time zone", "nullable": true},
+      {"name": "scheduled_arrival_local", "type": "timestamp without time zone", "nullable": true},
+      {"name": "actual_arrival", "type": "timestamp with time zone", "nullable": true},
+      {"name": "actual_arrival_local", "type": "timestamp without time zone", "nullable": true}
+    ]
   }
 ]

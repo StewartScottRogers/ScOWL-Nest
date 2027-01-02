@@ -7,5 +7,8 @@
   "bookings.routes": "79f824a291069b03f3c6dfd537b6d9b17c0b5714a9218ae7808d103095546683",
   "bookings.seats": "89a99c5f37b620760775d7835e14bfec66693ecf5c69dc1356ca0e3f657ad2db",
   "bookings.segments": "e38b7a3de293615ec3ab0f0c07bfdf0ae3fd4ec1ad39bc7fdb3326381046e536",
-  "bookings.tickets": "14af010d4f4d60c7f98ef6bebaea798f45122ef16fd3234c2ab3e08be0bf9161"
+  "bookings.tickets": "14af010d4f4d60c7f98ef6bebaea798f45122ef16fd3234c2ab3e08be0bf9161",
+  "bookings.airplanes": "361357ef3d017a8ccfbc8bef6256d7e0e766cfe9ba58169e6f8efe654b899812",
+  "bookings.airports": "697f4188bc0d25bc30f0a88ee2f5cb27d6faa1c87e90f775ea58576714126287",
+  "bookings.timetable": "cd03af61c9964a5e59544556bd82aab7e53ebbfac6d5eab273a90b2f7fc3b76f"
 }
